@@ -4,8 +4,6 @@ Plan a bulk file rename before you touch a single file. Drop files into the
 page, set your rules, check the live preview, then download a small script
 that does the renaming in the folder where the files actually live.
 
-**Play:** https://shimrana00-ux.github.io/file-sorter/
-
 ![File Sorter demo](demo.svg)
 
 ## What it does
